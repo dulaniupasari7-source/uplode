@@ -1,0 +1,5 @@
+you can run this code when you will type javac Main.java and java Main on cmd  you can run this code 
+
+Exampl(user name and password):
+    
+sashi,@123sashi 
